@@ -1,0 +1,9 @@
+# Raw datasets
+data/
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor files
+.vscode/
