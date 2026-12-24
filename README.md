@@ -19,6 +19,8 @@ The analysis was performed using PostgreSQL, with a focus on data cleaning, expl
 - PostgreSQL
 - pgAdmin 4
 - SQL
+- Data analysis
+- Healthcare analytics
 
 ## Data Cleaning
 
