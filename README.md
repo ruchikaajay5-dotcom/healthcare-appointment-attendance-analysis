@@ -64,10 +64,14 @@ The following areas were investigated using SQL:
 - **SMS reminders:** Appointments with an SMS reminder had a higher observed no-show rate (27.57%) than appointments without one (16.70%).
 - **Scholarship:** The observed no-show rate was 23.74% among patients with scholarships and 19.81% among patients without scholarships.
 
-## Repository Contents
+## Power BI Dashboard
 
-- `healthcare_appointment_analysis.sql` – SQL script containing data inspection, cleaning, validation, and exploratory analysis.
+The interactive Power BI dashboard presents appointment trends, attendance patterns, and factors associated with missed appointments.
 
-## Acknowledgements
+### Page 1: Healthcare Appointment Overview
 
-Dataset provided by [Kaggle – Medical Appointment No Shows](https://www.kaggle.com/datasets/joniarroba/noshowappointments).
+![Healthcare Appointment Overview](images/appointment_overview.png)
+
+### Page 2: Understanding Appointment No-Shows
+
+![Understanding Appointment No-Shows](images/no_show_analysis.png)
